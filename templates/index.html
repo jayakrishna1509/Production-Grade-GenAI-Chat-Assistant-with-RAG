@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GenAI Assistant</title>
+
+<link rel="stylesheet" href="/static/styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<header class="header">
+
+<div class="logo">
+🤖
+</div>
+
+<div class="title">
+<h1>Production-Grade GenAI Assistant with RAG</h1>
+<p>AI Powered Knowledge Assistant</p>
+</div>
+
+</header>
+
+
+<div id="chat-container">
+
+<div id="messages"></div>
+
+<div id="typing" class="typing hidden">
+Assistant is typing...
+</div>
+
+</div>
+
+
+<div class="input-area">
+
+<input
+id="user-input"
+placeholder="Ask something..."
+autocomplete="off"
+/>
+
+<button id="send-btn">
+Send
+</button>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
