@@ -22,9 +22,10 @@ The system retrieves relevant knowledge using semantic search and embeddings and
 
 ## Architecture
 
-<!--
-System architecture flow:
 
+## System architecture flow:
+
+```
 User
   |
   v
@@ -53,10 +54,10 @@ Generated Response
   |
   v
 Return Response to User
+```
 
-This architecture ensures responses are generated using retrieved knowledge
-instead of relying only on model training data.
--->
+This architecture ensures responses are generated using retrieved knowledge instead of relying only on model training data.
+
 
 ---
 
